@@ -1,0 +1,64 @@
+/* Charcoal showroom, warm paper, and neutral glass. Blue signals actions. */
+:root{
+  --ink:#242627;--muted:#575851;--navy:#242626;--blue:#315e89;--accent:#a8c8e4;
+  --line:#dad6cd;--bg:#f4f1ea;--white:#fffdf9;--glass-text:0 1px 2px #131413,0 1px 12px #131413d9;
+  --neutral-rim:inset 0 1px 0 #ffffff83,inset 0 -1px 1px #ffffff21,0 12px 28px #14141529;
+  --neutral-glint:radial-gradient(ellipse at var(--light-x,15%) var(--light-y,0%),#fff5e828,transparent 67%);
+}
+body,body[data-page=inventory]{background:#f4f1ea;color:var(--ink)}
+p,.muted,.intro p:not(.eyebrow){color:var(--muted)}
+.eyebrow,.text-link,.text-link:hover{color:#315e89}
+.skip{color:var(--ink)}
+header{background:#242626f2;border-color:#595a56;box-shadow:0 6px 24px #211d172b}
+header .navrow{background:var(--neutral-glint),linear-gradient(150deg,#ffffff17,#ffffff08 55%,#00000018);border-color:#ffffff4f;box-shadow:var(--neutral-rim);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+header .navrow:before{background:linear-gradient(105deg,#fff3,transparent 50%,#fff1)}
+header .navrow nav{background:#12131238;border-color:#ffffff42;box-shadow:inset 0 1px 0 #ffffff36}
+nav a,.brand small{color:#e6e2da}
+nav a[aria-current=page]{background:#375d80;color:white;border-color:#bdcfe180;box-shadow:inset 0 1px 0 #ffffff36}
+.brand img{box-shadow:none}
+.premium-hero{background-image:linear-gradient(90deg,#131514a8,#181a1940 51%,#181a1910),linear-gradient(0deg,#161817a0,transparent 58%),url('../images/index_background.jpg');border-color:#e1d9c9;box-shadow:0 18px 44px #241f1b33}
+.inventory-intro{background:linear-gradient(90deg,#1c1d1be8,#1b1d1b70 55%,#1f211d10),url('../images/index_background.jpg') right 53%/cover no-repeat;border-color:#bdb8ac;box-shadow:0 12px 28px #27232029}
+.optical-hero,.quick-search{background:var(--neutral-glint),linear-gradient(145deg,#28292454,#17181759 60%,#292a2666);border-color:#fff8e580;box-shadow:var(--neutral-rim);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.optical-hero:before,.quick-search:before{background:linear-gradient(90deg,transparent,#fff9edb8,transparent)}
+.hero .eyebrow,.dark .eyebrow,.cta .eyebrow{color:#c9dded}
+.hero em{color:#cfdfec}
+.premium-hero .lead,.inventory-intro .lead,.inventory-intro p:not(.eyebrow),.quick-search{color:#fffaf1}
+.quick-search input[type=search],.quick-search select{background:#222421e8;color:white;border-color:#ffffff66;box-shadow:inset 0 1px 0 #ffffff29}
+.quick-search input::placeholder{color:#e7e2d9}
+.quick-search select option{background:#242626;color:#fff}
+.btn,.btn:hover{background:#315e89;color:#fff;border-color:#41688d;text-shadow:none;box-shadow:inset 0 1px 0 #ffffff38,0 5px 14px #22222225;backdrop-filter:none;-webkit-backdrop-filter:none}
+.btn:hover{background:#264d70}
+.btn.secondary,.btn.outline{background:#faf7f0;color:#282927;border-color:#c9c4b9;box-shadow:none;text-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.btn.secondary:hover,.btn.outline:hover{background:#ede9df;color:#242626}
+header .btn.outline,.hero .btn.secondary,.cta .btn.outline{background:#28292387;color:#fffaf1;border-color:#ffffff70}
+header .btn.outline:hover,.hero .btn.secondary:hover,.cta .btn.outline:hover{background:#343630;color:#fff}
+.trust{background:#eeeae2;border-color:#ded9ce;backdrop-filter:none;-webkit-backdrop-filter:none}
+.trustgrid div,.trustgrid div+div,.card,body[data-page=inventory] .card,.steps article,.panel:not(.dark),body[data-page=inventory] .filters,.filters,body[data-page=inventory] .notice,.notice{background:#fffdf9;color:var(--ink);border-color:#d8d2c7;box-shadow:0 8px 22px #2521110f;backdrop-filter:none;-webkit-backdrop-filter:none}
+.card:before,.steps article:before,.panel:before,.filters:before,.cta:before,.budget-grid a:before{display:none}
+.card:hover,body[data-page=inventory] .card:hover{box-shadow:0 14px 24px #25211126}
+.trustgrid span,.trustgrid div>span,.vehicle-stock,body[data-page=inventory] .vehicle-stock{color:var(--muted)}
+.trustgrid svg,.steps span,.vehicle-arrow,body[data-page=inventory] .vehicle-arrow{color:var(--blue)}
+.vehicle-arrow,body[data-page=inventory] .vehicle-arrow{background:#f4f1eb;border-color:#d9d2c7;box-shadow:none}
+.price,body[data-page=home] #featured .price,.detailgrid .price,.specs dd,dd{color:var(--ink)}
+.specs dt,dt{color:var(--muted)}
+.specs div,.card-bottom,body[data-page=inventory] .card-bottom{border-color:var(--line)}
+.vehicle-meta span,body[data-page=inventory] .vehicle-meta span{background:#f0ede6;border-color:#d9d4c9;color:#484841}
+.card .photo,body[data-page=inventory] .card .photo,.detailgrid .mainphoto,.gallery button{background:#e7e2d8;border-color:#dbd4c7;color:#514f49}
+.gallery button[aria-pressed=true]{border-color:var(--blue)}
+body[data-page=inventory] .filters input:not([type=checkbox]),body[data-page=inventory] .filters select{background:#fffdf9;color:var(--ink);border-color:#aaa499;box-shadow:none;color-scheme:light}
+body[data-page=inventory] .filters input::placeholder{color:#625f57}
+.filters select option{background:#fffdf9;color:var(--ink)}
+input[type=checkbox]{accent-color:var(--blue)}
+.budget-grid a,.cta,.panel.dark,.footgrid{background:linear-gradient(155deg,#343532,#252624);color:#fffaf1;border-color:#494b45;box-shadow:0 10px 24px #2521111c;backdrop-filter:none;-webkit-backdrop-filter:none}
+.budget-grid small,.budget-grid span,.cta p:not(.eyebrow),.dark p:not(.eyebrow),footer p,footer a,.fine{color:#e5dfd3}
+.dark .specs dt,.dark .specs dd{color:#fffaf1}
+footer{background:#232523;border-color:#4e514a}
+@media(max-width:780px){.premium-hero{background-image:linear-gradient(90deg,#15171480,#15171426),linear-gradient(0deg,#161817b0,transparent 60%),url('../images/index_background.jpg')}}
+@media(prefers-reduced-transparency:reduce){header .navrow,header .navrow nav,.optical-hero,.quick-search{background:#282a27;backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+.inventory-intro,.inventory-intro h1{color:#fffaf1}
+.inventory-intro .eyebrow{color:#d3e0eb}
+.quick-label small{color:#e7e2d9}
+.quick-label svg{color:#dbded8}
+body[data-page=home] header{background:#2426268a}
+@media(prefers-reduced-transparency:reduce){body[data-page=home] header{background:#242626}}
