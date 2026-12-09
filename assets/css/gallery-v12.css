@@ -1,0 +1,19 @@
+/* A matching inset and a quiet, photo-coloured surround keep both orientations intact. */
+.card .photo,body[data-page=inventory] .card .photo,.detailgrid .mainphoto{
+  --photo-inset:clamp(9px,1.5vw,18px);isolation:isolate;background:#ece8df;border-color:#e3ded3;
+}
+.detailgrid .mainphoto{--photo-inset:clamp(12px,2vw,24px);border-radius:22px}
+.card .photo::before,.detailgrid .mainphoto::before{
+  content:"";position:absolute;inset:-16%;z-index:-1;
+  background:var(--photo-mat,linear-gradient(145deg,#f5f2eb,#ddd6cb)) center/cover no-repeat;
+  filter:blur(29px) saturate(.55);opacity:.42;pointer-events:none;
+}
+.card .photo>img,.detailgrid .mainphoto>img{
+  inset:var(--photo-inset);width:calc(100% - 2 * var(--photo-inset));height:calc(100% - 2 * var(--photo-inset));object-fit:contain;
+}
+.card .photo .tag{z-index:2}
+.gallery button{padding:3px;background:#eeeae2}
+.gallery img{object-fit:contain;background:#ebe7df;border-radius:4px}
+@media(prefers-reduced-transparency:reduce){
+  .card .photo::before,.detailgrid .mainphoto::before{display:none}
+}
