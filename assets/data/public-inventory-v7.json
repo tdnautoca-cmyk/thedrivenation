@@ -19,7 +19,8 @@
     "Vehicle Overview": "Pearl White 2009 Toyota Venza V6 AWD with a 3.5-litre V6, automatic transmission and Active Torque Control All-Wheel Drive.\n\nFeatures include heated leather seats, a dual-pane panoramic sunroof, factory navigation, a backup camera, a 13-speaker JBL Synthesis sound system and factory 20-inch alloy wheels.\n\nProfessionally detailed and mechanically inspected. Available to view at The Drive Nation in Surrey, near 132 Street and King George Boulevard.",
     "Card Price Note": "$9,250 + $399 doc fee, before tax",
     "CARFAX URL": "https://vhr.carfax.ca/?id=dFLZFVfU77bQtfQdy+asTMF9JG3fJ7do",
-    "Vehicle History Note": "See the CARFAX report for prior claims and recall history."
+    "Vehicle History Note": "See the CARFAX report for prior claims and recall history.",
+    "Base Price": "9250"
   },
   {
     "Stock Number": "10004",
@@ -28,8 +29,8 @@
     "Make": "Hyundai",
     "Model": "Elantra",
     "Trim": "GL Sedan",
-    "Price": "9498",
-    "Price Note": "Before applicable taxes. Includes $299 documentation fee ($9,199 vehicle price).",
+    "Price": "9598",
+    "Price Note": "Before applicable taxes. Includes $399 documentation fee ($9,199 vehicle price).",
     "Mileage (in KM)": "164000",
     "Drivetrain": "FWD",
     "Transmission": "Automatic",
@@ -37,7 +38,8 @@
     "VIN": "KMHD84LF3HU335707",
     "Photo Prefix": "elantra-10004",
     "Photo Count": "10",
-    "Card Price Note": "$9,199 + $299 doc fee, before tax",
-    "Vehicle Overview": "This 2017 Hyundai Elantra GL sedan pairs a 2.0-litre four-cylinder engine with an automatic transmission. It’s an economical, practical choice for everyday commuting.\n\nFeatures include heated front seats, a heated leather-wrapped steering wheel, a 7-inch touchscreen with Apple CarPlay and Android Auto, a backup camera with dynamic guidelines, blind-spot detection, Bluetooth, cruise control, steering-wheel controls and keyless entry.\n\nProfessionally inspected and detailed. Contact The Drive Nation near 132 Street and King George Boulevard in Surrey to arrange a viewing or test drive. Dealer #D50641."
+    "Card Price Note": "$9,199 + $399 doc fee, before tax",
+    "Vehicle Overview": "This 2017 Hyundai Elantra GL sedan pairs a 2.0-litre four-cylinder engine with an automatic transmission. It’s an economical, practical choice for everyday commuting.\n\nFeatures include heated front seats, a heated leather-wrapped steering wheel, a 7-inch touchscreen with Apple CarPlay and Android Auto, a backup camera with dynamic guidelines, blind-spot detection, Bluetooth, cruise control, steering-wheel controls and keyless entry.\n\nProfessionally inspected and detailed. Contact The Drive Nation near 132 Street and King George Boulevard in Surrey to arrange a viewing or test drive. Dealer #D50641.",
+    "Base Price": "9199"
   }
 ]
